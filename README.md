@@ -21,12 +21,6 @@ The app sends the photo to Google's Gemini model through its API, which reads th
 - Streamlit
 - Google Gemini API
 
-## Run locally
-
-1. Install the requirements: `pip install -r requirements.txt`
-2. Create `.streamlit/secrets.toml` containing `GEMINI_API_KEY = "your-key"`
-3. Start the app: `streamlit run emotion.py`
-
 ## Limitations
 
 Scores are the model's estimates and may not reflect how a person really feels. Photos are sent to Google for analysis, so only upload pictures you have permission to use.
