@@ -2,7 +2,7 @@
 
 A web app that predicts emotion from a photo of a face.
 
-**Live demo:** paste-your-live-link-here
+**Live demo:** [paste-your-live-link-here](https://emotion-detection-esd9uxstczlduqv43pmfp3.streamlit.app/)
 
 ## Features
 
